@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For smooth page transitions and beautiful micro-interactions"
+  "react-hook-form": "For performant and robust form state management"
+  "@hookform/resolvers": "For Zod schema validation integration with react-hook-form"
+  "zod": "For strict schema validation of inputs"
+  "qrcode.react": "For generating WhatsApp link QR codes on the fly"
+  "date-fns": "For elegant date formatting in dashboard and admin panels"
+  "lucide-react": "For crisp, modern icons"
+
+images:
+  - path: "artifacts/whatsapp-builder/public/images/auth-bg.png"
+    description: "Abstract, modern gradient mesh background in subtle shades of WhatsApp green, teal, and soft white. Very clean, premium corporate feel."
+    aspect_ratio: "9:16"
+  - path: "artifacts/whatsapp-builder/public/images/empty-pages.png"
+    description: "A clean, modern flat illustration of a web page wireframe floating with a green chat bubble next to it. Minimalist, geometric."
+    aspect_ratio: "1:1"
+
+notes:
+  - App relies on @workspace/api-client-react for TanStack Query hooks.
+  - Using session cookies for auth, API base path is /api.
